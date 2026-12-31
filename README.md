@@ -19,6 +19,10 @@ I want to learn how to turn messy data into clear answers. For example, given a 
 
 <img src="./route.gif" width="100%" alt="HTML, CSS, JavaScript, PHP, Laravel and Python">
 
+<img src="./station-stats.png" width="100%" alt="GitHub statistics as of December 31, 2026. 8 contributions in the last year, 8 public repositories, 1 follower and 7 following.">
+
+<img src="./sakura.gif" width="100%" alt="A cyan snake travels through my GitHub contribution calendar, collecting pink squares.">
+
 <img src="./platform.gif" width="100%" alt="Platform 29">
 <p align="center"><a href="https://rasdi29.github.io/Rasdi29/TokyoExpress.html?nyc=1"><img src="./clock.gif" width="100%" alt="Open the live NYC clock"></a></p>
 
