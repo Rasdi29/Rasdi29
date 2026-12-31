@@ -1,9 +1,9 @@
 <a href="https://rasdi29.github.io/Rasdi29/TokyoExpress.html?nyc=1"><img src="./NYC29.gif" width="100%" alt="Rasdi29 Express passing through Akihabara on a rainy night"></a>
 
-<h1 align="center">Hi, I’m Rasdi 👋</h1>
+<img src="./hello.gif" width="100%" alt="Hi, I’m Rasdi">
 <p align="center"><b>Aspiring Data Scientist · Python · Databases</b></p>
 
-## About me
+<img src="./about.gif" width="100%" alt="About me">
 
 <img align="right" width="36%" src="./desk.gif" alt="Pixel artist wearing headphones at a dual-monitor desk">
 
@@ -13,11 +13,11 @@ I want to learn how to turn messy data into clear answers. For example, given a 
 
 <br clear="all">
 
-<h3 align="center">Languages &amp; tools</h3>
+<img src="./tools.gif" width="100%" alt="Languages and tools">
 
-<img src="./line.png" width="100%" alt="HTML, CSS, JavaScript, PHP, Laravel and Python">
+<img src="./route.gif" width="100%" alt="HTML, CSS, JavaScript, PHP, Laravel and Python">
 
 <h3 align="center">Platform 29 · 秋葉原</h3>
-<p align="center"><a href="https://rasdi29.github.io/Rasdi29/TokyoExpress.html?nyc=1"><b>Open the live NYC clock ↗</b></a></p>
+<p align="center"><a href="https://rasdi29.github.io/Rasdi29/TokyoExpress.html?nyc=1"><img src="./clock.gif" width="100%" alt="Open the live NYC clock"></a></p>
 
 <img src="./night.gif" width="100%" alt="A night train crosses the Tokyo skyline in the rain">
