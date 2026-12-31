@@ -1,7 +1,7 @@
 <a href="https://rasdi29.github.io/Rasdi29/TokyoExpress.html?nyc=1"><img src="./NYC29.gif" width="100%" alt="Rasdi29 Express passing through Akihabara on a rainy night"></a>
 
 <img src="./hello.gif" width="100%" alt="Hi, I’m Rasdi">
-<p align="center"><b>Aspiring Data Scientist · Python · Databases</b></p>
+<img src="./focus.gif" width="100%" alt="Aspiring Data Scientist · Python · Databases">
 
 <img src="./about.gif" width="100%" alt="About me">
 
@@ -13,11 +13,13 @@ I want to learn how to turn messy data into clear answers. For example, given a 
 
 <br clear="all">
 
+<img src="./delay.gif" width="100%" alt="Simulated train delays in minutes by hour. Delays peak at 12 minutes at 8 AM and 14 minutes at 6 PM.">
+
 <img src="./tools.gif" width="100%" alt="Languages and tools">
 
 <img src="./route.gif" width="100%" alt="HTML, CSS, JavaScript, PHP, Laravel and Python">
 
-<h3 align="center">Platform 29 · 秋葉原</h3>
+<img src="./platform.gif" width="100%" alt="Platform 29">
 <p align="center"><a href="https://rasdi29.github.io/Rasdi29/TokyoExpress.html?nyc=1"><img src="./clock.gif" width="100%" alt="Open the live NYC clock"></a></p>
 
 <img src="./night.gif" width="100%" alt="A night train crosses the Tokyo skyline in the rain">
